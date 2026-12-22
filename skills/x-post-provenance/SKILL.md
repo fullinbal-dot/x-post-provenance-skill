@@ -1,12 +1,12 @@
 ---
 name: x-post-provenance
-description: Trace the origin and credibility of a technical X/Twitter post for developers. Use for open-source recommendations, AI tools, product announcements, technical breakthroughs, or startup claims when the user wants to find the original source, possible rewrites, actual evidence, or public commercial incentives. Do not use merely to summarize posts or identify private people.
+description: Trace a technical X/Twitter post to the people and sources worth following, and verify its origin and credibility for developers. Use for open-source recommendations, AI tools, product announcements, technical breakthroughs, or startup claims when the user wants to find the original source, possible rewrites, actual evidence, or public commercial incentives. Do not use merely to summarize posts or identify private people.
 license: MIT
 ---
 
 # X Post Provenance
 
-Find the person or project behind a technical claim, not merely the account that made it go viral. Return direct links and an evidence-based judgment about both the information and the post's production and distribution.
+When a developer finds an interesting post, help them discover the people and information sources worth adding to their long-term feed, rather than automatically following a viral account whose other posts may be unrelated. Investigate the post as a path to better sources: return links, evidence, and concrete follow recommendations. Source discovery is the goal; fact-checking and incentive analysis are supporting methods.
 
 ## 1. Capture the artifact
 
@@ -44,12 +44,20 @@ Prioritize the one to three consequential technical claims. Open their actual pr
 
 Record each key claim as supported, contradicted, partly supported, or unresolved, with exact scope and link. A creator's post establishes what they said, not the truth of a reported experiment. Separate independent origins from copies.
 
-## 5. Return the judgment
+## 5. Find sources worth following
+
+Starting from the topic that interested the user (ask only if genuinely ambiguous), identify up to three sources that offer sustained, relevant information. Prefer the actual builders, maintainers, researchers, official project/news channels or other high-quality original sources. Distinguish an earliest accessible post from a source worth following regularly.
+
+For each candidate, inspect public work and several recent relevant posts or official updates where available. Check continuing engagement with the topic, original contributions or firsthand explanations, useful evidence, and what the user would see by following. Prefer a verified X profile link plus an official repository, blog, release feed or publication when it offers a more focused stream. A curator can be worth following if their consistent useful work warrants it; do not assume every curator is low quality. A creator may be worth bookmarking for one project without following their entire feed.
+
+Return the best candidates in priority order, why each is relevant, what to expect, and whether the evidence is sufficient to recommend following, bookmarking a particular resource, or monitoring a narrower source. If no trustworthy recurring source is found, provide the verified one-time source and say so. Do not automatically follow, subscribe, or interact with accounts.
+
+## 6. Return the judgment
 
 Answer in the user's language, lead with the result, and include only important uncertainty. Use this concise structure:
-1. **Origin:** earliest located source and most likely direct source, with date/link and evidence.
-2. **Propagation:** verified and inferred relationships; mark gaps; do not fabricate a chain.
-3. **Why posted:** observed incentives and workflow evidence, plausible explanation clearly labeled inference; distinguish a claim about the account from this individual post.
-4. **Technical value:** what is actually new/real, links to the original project or evidence, and what isn't established.
+1. **Worth following:** 1–3 public profiles or focused information sources, direct links, why each matters, and follow versus bookmark recommendation.\n2. **Origin:** earliest located source and most likely direct source, with date/link and evidence.
+3. **Propagation:** verified and inferred relationships; mark gaps; do not fabricate a chain.
+4. **Why posted:** observed incentives and workflow evidence, plausible explanation clearly labeled inference; distinguish a claim about the account from this individual post.
+5. **Technical value:** what is actually new/real, links to the original project or evidence, and what isn't established.
 
-If no earlier match is accessible, say so; still verify the technical source and incentives. For an unavailable target, state exactly which part was not read and make only conditional conclusions. A useful stopping point is when material claims have a source or explicit gap, a plausible chain has been checked, and further searching is unlikely to change the answer. In difficult cases use [evidence and report format](references/evidence.md). Do not give artificial numerical probability or a blanket trust score.
+If no earlier match is accessible, say so; still verify the technical source and incentives. For an unavailable target, state exactly which part was not read and make only conditional conclusions. A useful stopping point is when material claims have a source or explicit gap, a plausible chain has been checked, the reader has a substantiated follow or bookmark recommendation (or a clear source gap), and further searching is unlikely to change the answer. In difficult cases use [evidence and report format](references/evidence.md). Do not give artificial numerical probability or a blanket trust score.

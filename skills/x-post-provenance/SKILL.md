@@ -55,7 +55,8 @@ Return the best candidates in priority order, why each is relevant, what to expe
 ## 6. Return the judgment
 
 Answer in the user's language, lead with the result, and include only important uncertainty. Use this concise structure:
-1. **Worth following:** 1–3 public profiles or focused information sources, direct links, why each matters, and follow versus bookmark recommendation.\n2. **Origin:** earliest located source and most likely direct source, with date/link and evidence.
+1. **Worth following:** 1–3 public profiles or focused information sources, direct links, why each matters, and follow versus bookmark recommendation.
+2. **Origin:** earliest located source and most likely direct source, with date/link and evidence.
 3. **Propagation:** verified and inferred relationships; mark gaps; do not fabricate a chain.
 4. **Why posted:** observed incentives and workflow evidence, plausible explanation clearly labeled inference; distinguish a claim about the account from this individual post.
 5. **Technical value:** what is actually new/real, links to the original project or evidence, and what isn't established.
